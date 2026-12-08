@@ -1,0 +1,69 @@
+EXPLORATORY-DATA-ANALYSIS,,,,,,,,,,,,
+,,,,,,,,,,,,
+DATASET OVERVIEW ,,,,CUSTOMER SEGMENT -ORDER QUANTITY ANALYSIS :,,,,,TOP 10 PERFORMING PRODUCT BY PROFIT SUB-CATEGORY ANALYSIS :,,,
+METRIC,VALUE,,,Segment,Sum of Quantity,Count of Order ID,,,Sub-Category,Sum of Profit,,
+TOTAL SALES,2296919.7,,,Consumer,19516,5190,,,Accessories,41936.78,,
+TOTAL PROFIT,286409.85,,,Corporate,11613,3021,,,Appliances,18138.07,,
+TOTAL QUANTITY,37871,,,Home Office,6742,1782,,,Binders,30221.64,,
+TOTAL ORDERS,5009,,,Grand Total,37871,9993,,,Chairs,26602.21,,
+TOTAL CUSTOMERS,793,,,,,,,,Copiers,55617.9,,
+AVERAGE ORDER VALUE,458.56,,, TOP 10 PERFORMING PRODUCT BY SALES SUB-CATEGORY ANALYSIS :,,,,,Envelopes,6964.1,,
+PROFIT MARGIN,12.47,,,Sub-Category,Sum of Sales,,,,Furnishings,13059.25,,
+,,,,Accessories,167380.31,,,,Paper,34053.34,,
+CATEGORY WISE SALES & PROFIT :,,,,Appliances,107532.14,,,,Phones,44516.25,,
+Category,Sum of Sales,Sum of Profit,,Binders,203412.77,,,,Storage,21279.05,,
+Furniture,741718.61,18463.31,,Bookcases,114880.05,,,,Grand Total,292388.59,,
+Office Supplies,719046.99,122490.88,,Chairs,328167.76,,,,,,,
+Technology,836154.1,145455.66,,Copiers,149528.01,,,,,,,
+Grand Total,2296919.7,286409.85,,Machines,189238.68,,,,TOP 10 PERFORMING STATES : ,,,
+,,,,Phones,330007.1,,,,State,Sum of Profit,,
+REGION WISE SALES & PROFIT :,,,,Storage,223843.59,,,,California,76381.6,,
+Region,Sum of Sales,Sum of Profit,,Tables,206965.68,,,,Delaware,9977.37,,
+Central,501239.88,39706.45,,Grand Total,2020956.09,,,,Georgia,16250.08,,
+East,678499.99,91534.9,,,,,,,Indiana,18382.97,,
+South,391721.9,46749.71,,SHIP MODE PERFORMANCE :,,,,,Kentucky,11199.7,,
+West,725457.93,108418.79,,Ship Mode,Sum of Sales,Sum of Profit,Count of Order ID,,Michigan,24463.15,,
+Grand Total,2296919.7,286409.85,,First Class,351428.43,48969.95,1538,,Minnesota,10823.22,,
+,,,,Same Day,128363.12,15891.9,543,,New York,74038.64,,
+SEGMENT WISE SALES & PROFIT :,,,,Second Class,459193.44,57446.49,1945,,Virginia,18598,,
+Segment,Sum of Sales,Sum of Profit,,Standard Class,1357934.71,164101.51,5967,,Washington,33402.7,,
+Consumer,1161286.44,134084.86,,Grand Total,2296919.7,286409.85,9993,,Grand Total,293517.43,,
+Corporate,706261.34,92013.92,,,,,,,,,,
+Home Office,429371.92,60311.07,,,,,,,,,,
+Grand Total,2296919.7,286409.85,,,,,,,,,,
+,,,,,,,,,,,,
+YEAR AND MONTH WISE SALES ANALYSIS :,,,,,,,YEAR AND MONTH WISE PROFIT ANALYSIS :,,,,,
+Sum of Sales,YEAR,,,,,,Sum of Profit,YEAR,,,,
+MONTH,2014,2015,2016,2017,Grand Total,,MONTH,2014,2015,2016,2017,Grand Total
+January,14236.9,18174.08,18542.52,43971.37,94924.87,,January,2450.18,-3280.97,2824.82,7140.45,9134.48
+February,4519.92,11951.4,22978.82,20301.12,59751.26,,February,862.3,2813.84,5004.59,1613.89,10294.62
+March,55691.04,38726.26,51715.86,58872.35,205005.51,,March,498.72,9732.07,3611.98,14751.87,28594.64
+April,28013.98,34195.25,38750.04,36521.52,137480.79,,April,3500.92,4187.53,2977.88,933.3,11599.63
+May,23648.28,30131.72,56987.75,44261.08,155028.83,,May,2738.74,4667.83,8662.09,6342.7,22411.36
+June,34595.14,24797.31,40344.54,52981.73,152718.72,,June,4976.56,3335.56,4750.33,8223.42,21285.87
+July,33946.37,28765.32,39261.99,45264.43,147238.11,,July,-841.46,3288.71,4432.9,6952.6,13832.75
+August,27909.47,36898.32,31115.35,63120.85,159043.99,,August,5318.11,5355.82,2062.05,9041.09,21777.07
+September,81777.34,64595.87,73410.09,87866.66,307649.96,,September,8328.08,8209.17,9328.68,10991.57,36857.5
+October,31453.37,31404.9,59687.8,77776.96,200323.03,,October,3448.23,2817.37,16243.22,9275.38,31784.2
+November,78628.74,75972.51,79412.03,118447.81,352461.09,,November,9292.15,12474.8,4011.45,9690.1,35468.5
+December,69545.64,74919.52,96999.07,83829.31,325293.54,,December,8983.59,8016.96,17885.28,8483.4,43369.23
+Grand Total,483966.19,470532.46,609205.86,733215.19,2296919.7,,Grand Total,49556.12,61618.69,81795.27,93439.77,286409.85
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+?? KEY INSIGHTS :,,,,,,,,,,,,
+,,,,,,,,,,,,
+"* Sales grew 51.5% from 2014 to 2017 (483,966 to 733,215).",,,,,,,,,,,,
+,,,,,,,,,,,,
+"* September, November and December bring 42.9% of total sales.",,,,,,,,,,,,
+,,,,,,,,,,,,
+"* Furniture earns only a 2.5% profit margin, while Office Supplies and Technology earn about 17%.",,,,,,,,,,,,
+,,,,,,,,,,,,
+"* Copiers are the most profitable sub-category (55,618 profit).",,,,,,,,,,,,
+,,,,,,,,,,,,
+"* West is the top region, and Central has the lowest margin (7.9%).",,,,,,,,,,,,
+,,,,,,,,,,,,
+* California and New York together give 52.5% of total profit.,,,,,,,,,,,,
+,,,,,,,,,,,,
+"* Consumer is the biggest segment (50.6% of sales), but Home Office has the best margin (14.0%).",,,,,,,,,,,,
+,,,,,,,,,,,,
+"* Two months made a loss: January 2015 (-3,281) and July 2014 (-841), even though most months were profitable. ",,,,,,,,,,,,
