@@ -111,4 +111,4 @@ Full details:  [Task 3 repository](https://github.com/Sakthivel-777/SWYNEX-INTER
 | `cleaned_Superstore.csv` | Cleaned dataset |
 | `SWYNEX_EDA_Superstore.xlsx` | Excel analysis workbook |
 | `Superstore_interactive_dashboard.pbix` | Power BI dashboard file |
-| `overview.png`, `performance.png`, `deepdrive.png` | Dashboard screenshots |
+| `overview.png`, `performance.png`, `Deepdrive.png` | Dashboard screenshots |
