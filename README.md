@@ -65,7 +65,7 @@ KPI cards, monthly sales trend by year, profit by state.
 | Monthly sales trend by year | When do sales peak? | Time stock and campaigns for Sep to Dec |
 | Profit by state (top 10) | Where does profit come from? | Reduce dependence on California and New York |
 
-### Profit analysis: where does profit come from?
+### Performance: where does profit come from?
 Profit by sub-category (waterfall), profit by region, sales by segment.
 
 | Visual | Question it answers | Decision it supports |
@@ -74,7 +74,7 @@ Profit by sub-category (waterfall), profit by region, sales by segment.
 | Profit by region | Which region needs attention? | Investigate Central costs and pricing |
 | Sales by segment | Who are the main customers? | Balance Consumer volume with Home Office margin |
 
-### Pricing and category: what is hurting profit?
+### Deepdrive: what is hurting profit?
 Profit by discount, sales vs profit by category.
 
 | Visual | Question it answers | Decision it supports |
