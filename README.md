@@ -1,6 +1,6 @@
 # Superstore Sales Analytics: From Raw Data to Business Decisions
 
-An end-to-end analytics project built during my SWYNEX Technologies internship. I cleaned a raw retail sales dataset, analysed it in Excel, built an interactive Power BI dashboard, and turned the findings into decisions a business manager can act on.
+An end-to-end analytics project built during my SWYNEX Technologies internship. I cleaned a raw retail sales dataset, analysed it in Excel, built an interactive Power BI dashboard, and turned the findings into business decisions.
 
 ## Decision summary (read this first)
 | # | Decision | Evidence |
@@ -58,7 +58,6 @@ The dashboard has 3 report pages, 5 KPI cards and 3 slicers (Year, Region, Categ
 
 ### Overview: how is the business doing?
 KPI cards, monthly sales trend by year, profit by state.
-![Overview](dashboard_overview.png)
 
 | Visual | Question it answers | Decision it supports |
 |---|---|---|
@@ -68,7 +67,6 @@ KPI cards, monthly sales trend by year, profit by state.
 
 ### Profit analysis: where does profit come from?
 Profit by sub-category (waterfall), profit by region, sales by segment.
-![Profit analysis](dashboard_profit_analysis.png)
 
 | Visual | Question it answers | Decision it supports |
 |---|---|---|
@@ -78,7 +76,6 @@ Profit by sub-category (waterfall), profit by region, sales by segment.
 
 ### Pricing and category: what is hurting profit?
 Profit by discount, sales vs profit by category.
-![Discount and category](dashboard_discount_category.png)
 
 | Visual | Question it answers | Decision it supports |
 |---|---|---|
@@ -113,4 +110,4 @@ Profit by discount, sales vs profit by category.
 | `cleaned_Superstore.csv` | Cleaned dataset |
 | `SWYNEX_EDA_Superstore.xlsx` | Excel analysis workbook |
 | `SWYNEX_Superstore_Dashboard.pbix` | Power BI dashboard file |
-| `dashboard_overview.png`, `dashboard_profit_analysis.png`, `dashboard_discount_category.png` | Dashboard screenshots |
+| `dashboard_overview.png`, `dashboard_performance.png`, `dashboard_deepdrive.png` | Dashboard screenshots |
