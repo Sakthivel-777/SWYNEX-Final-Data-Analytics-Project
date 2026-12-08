@@ -83,7 +83,7 @@ Profit by discount, sales vs profit by category.
 | Sales vs profit by category | Which category sells well but earns little? | Fix Furniture pricing |
 
 **How to use it:** pick a Year, Region or Category in the slicers and every card and chart updates. For example, filter by Region to see which categories drive that region's profit.
-
+Full details:  [Task 3 repository](https://github.com/Sakthivel-777/SWYNEX-INTERACTIVE-DASHBOARD.git)
 ## 6. Key insights and recommended actions
 | Insight | Evidence | Recommended action |
 |---|---|---|
